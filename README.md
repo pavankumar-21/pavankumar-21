@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+# 👋 Hi, I’m Pavan Kumar Ginkala  <br>🚗 Mechanical Engineer | Automotive & Embedded Systems Enthusiast | Grad Student in International Automotive Engineering<br><br>---<br><br>## 🧠 About Me<br>- 🎓 Master’s student in **International Automotive Engineering** with a strong foundation in mechanical design, testing, and validation  <br>- 🔧 Hands-on experience in **production, quality, and R&D** through industry roles in automotive and manufacturing  <br>- 💡 Passionate about **automotive safety systems, mechatronics, and data-driven engineering**  <br>- 🌍 Actively seeking opportunities to contribute to **automotive product development, testing, and validation teams**<br><br>---<br><br>## 🛠️ Tech Stack<br><br>### 🔩 Mechanical & Simulation<br>![SolidWorks](https://img.shields.io/badge/SolidWorks-CC0000?style=flat&logo=solidworks&logoColor=white)<br>![CATIA](https://img.shields.io/badge/CATIA-005386?style=flat)<br>![AutoCAD](https://img.shields.io/badge/AutoCAD-E34F26?style=flat)<br>![ANSYS](https://img.shields.io/badge/ANSYS-FFB71B?style=flat)<br>![FEM](https://img.shields.io/badge/FEM-Simulations-blue)<br><br>### ⚙️ Embedded & Programming<br>![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c)<br>![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)<br>![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat)<br>![Simulink](https://img.shields.io/badge/Simulink-orange?style=flat)<br><br>### 🗄️ Data & Tools<br>![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat)<br>![CAN Bus](https://img.shields.io/badge/CAN-Bus-critical)<br>![MCP2515](https://img.shields.io/badge/MCP2515-CAN_Controller-lightgrey)<br><br>---<br><br>## 📊 GitHub Stats<br>![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=default)<br>![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact)<br><br>---<br><br>## 🚀 Featured Projects<br><br>### 🔌 CAN-Enabled Environmental Monitoring & Remote Data Logging<br>**Tech Used:** Arduino UNO R3 & R4, DHT11 Sensor, MCP2515, CAN Protocol  <br>- Designed an IoT-based system to verify heater performance in real winter conditions  <br>- Implemented **CAN communication** for real-time temperature & humidity data transfer  <br>- Enabled **remote web-based visualization** for continuous monitoring and analysis  <br><br>---<br><br>### ☀️ Experimental Examination of Solar Air Heater<br>**Tech Used:** Thermodynamics, Heat Transfer, Instrumentation, Data Analysis  <br>- Designed a solar air heater with a **modified absorber configuration**  <br>- Conducted experimental testing to evaluate thermal performance  <br>- Achieved improved efficiency compared to conventional designs  <br><br>---<br><br>## 🤝 Let’s Connect<br>- 💼 LinkedIn: [linkedin.com/in/pavan-kumar-ginkala-a42a57193](https://www.linkedin.com/in/pavan-kumar-ginkala-a42a57193)<br>- 📧 Email: **ginkalapavankumar@gmail.com**<br>- 🌐 Portfolio: *Coming Soon*<br><br>---<br><br>⭐ *Always curious. Always building. Always learning.*<br>
 
-<!--
-**pavankumar-21/pavankumar-21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/pavan-kumar-ginkala-a42a57193) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pavankumarginkala@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=pavankumar-21&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=pavankumar-21&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=pavankumar-21&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://visitcount.itsvg.in/api?id=pavankumar-21&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
