@@ -1,6 +1,6 @@
 # 👋 Hi, I'm PavanKumar Ginkala
 
-### 🎓 Mechanical Engineer | MSc Automotive Engineering |
+### 🎓 Mechanical Engineer | MSc Automotive Engineering(vehicle electronics) |
 
 ---
 
