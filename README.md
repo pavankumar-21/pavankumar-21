@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Pavan Kumar Ginkala
+# 👋 Hi, I'm PavanKumar Ginkala
 
 ### 🎓 Mechanical Engineer | MSc Automotive Engineering |
 
