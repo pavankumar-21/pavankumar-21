@@ -1,20 +1,20 @@
 # 👋 Hi, I'm PavanKumar Ginkala
 
-### 🎓 Mechanical Engineer | MSc Automotive Engineering(vehicle electronics) |
+### 🎓 Mechanical Engineer | M.Eng. Automotive Engineering (Vehicle Electronics) | GenAI, Edge AI & Embedded Systems
 
 ---
 
 ## 🌟 About Me
 
-I'm a **Mechanical Engineer with a First Class degree** (GPA: 1.5/5)With **hands-on R&D experience** in automotive and manufacturing sectors, I'm combining my strong mechanical engineering foundation with growing expertise in microcontroller programming, edge AI, and hardware-software integration. My background in **3D CAD design, testing methodologies, and prototyping** provides unique perspective for embedded systems development.
+I'm a **Mechanical Engineer with a First Class degree** (grade 1.5, German scale) with **hands-on R&D and production experience** in the automotive and manufacturing sectors. I combine that foundation with growing expertise in **vision-language models, GenAI tooling**, edge AI, and hardware-software integration. My background in **3D CAD design, testing methodologies, and prototyping** provides unique perspective for embedded systems development.
 
-**Career Pivot:** Transitioning from traditional mechanical engineering and manufacturing to **embedded systems engineering** - where I can merge hardware knowledge with intelligent software solutions.
+**Career Pivot:** Moving from traditional mechanical engineering and manufacturing towards **AI and embedded systems**, where I can merge hardware and shop-floor knowledge with intelligent software solutions.
 
 ---
 
 ## 💼 Professional Background
 
-### **Controls & Mechatronics Engineer – R&D** (Jul 2023 - Mar 2024)
+### **Mechatronics R&D Intern** (Jun 2023 - Feb 2024)
 **TAFE (Tractors and Farm Equipment Limited), Chennai, India**
 
 - Developed 3D CAD models and technical drawings using **PTC Creo** for prototype design and validation
@@ -23,11 +23,11 @@ I'm a **Mechanical Engineer with a First Class degree** (GPA: 1.5/5)With **hands
 - Executed functional testing on prototype hardware and documented iterative improvements
 - **Key Learning:** Hardware-software integration in automotive applications
 
-### **Production & Quality Assurance Engineer** (Jan 2023 - Jun 2023)
-**TVS-Sundram Fasteners Limited, Chennai, India**
+### **Graduate Engineer Trainee – Production & Quality Assurance** (Jan 2023 - Jun 2023)
+**Sundram Fasteners Ltd (TVS Group), Chennai, India**
 
-- Operated and supervised machining and assembly lines with precision tolerance maintenance
-- Conducted quality inspection using metrology instruments and mechanical testing equipment
+- Operated CNC machining lines, monitoring process parameters to hold dimensional tolerances
+- Conducted quality inspection with metrology instruments and ultrasonic testing (NDT); documented non-conformances
 - Analyzed production data and identified process variability sources
 - **Key Learning:** Quality-first mindset, testing methodologies, real-world manufacturing challenges
 
@@ -66,6 +66,28 @@ I'm a **Mechanical Engineer with a First Class degree** (GPA: 1.5/5)With **hands
 - **Testing & Metrology:** Functional testing, performance validation, quality inspection
 - **Prototyping:** 3D printing, lab fabrication, assembly
 - **Documentation:** Technical drawings, test reports, quality procedures
+
+---
+
+## 🧠 AI & Research Projects
+
+### 🚦 **VLM-based Traffic Scenario Analysis** - Group Project, THI (grade 1.0) | Team lead
+- Led a team of six: task planning, progress tracking and team meetings
+- Preprocessed ROS 2 thermal-camera logs into 1,002 three-second video clips (frame extraction, FFmpeg segmentation)
+- Ran **Qwen2-VL-7B** inference with structured JSON prompts, density clustering and a latency study
+- Built an **MAE / consistency evaluation** against hand-checked ground truth; QLoRA fine-tuning cut counting error by 65% (0.49 → 0.17)
+- Used **GitHub Copilot and Cursor** throughout development
+
+**Tech:** Python, PyTorch, Hugging Face Transformers, FFmpeg, JSON/CSV pipelines
+
+### 📄 **Research Paper: VLM-based Car Counting in Traffic Video** (co-author with supervising professor, manuscript in preparation)
+- Carried out all experiments: batch inference with InternVL2.5-8B, GPT-4V and LLaVA-1.6-34B
+- Designed the evaluation framework: MAE, RMSE, R², consistency rate, bias, temporal noise index, Bland-Altman analysis
+- Built an interactive Chart.js dashboard for results
+
+### 👗 **1-AP Fashion Sense** - AI-assisted web app (private)
+- Python Flask app with SQLite wardrobe memory and multi-user profiles
+- Developed with **Replit AI** as a coding assistant
 
 ---
 
@@ -138,7 +160,7 @@ End-to-end system integration: hardware input (button + camera) → image proces
 ### **B.Eng Mechanical Engineering** ✅ Completed
 **Panimalar Engineering College, Chennai, India** | 2019-2023
 
-**Grade:** First Class with Distinction (GPA: 1.5/5)
+**Grade:** 1.5 (German scale), First Class with Distinction
 
 **Relevant Coursework:**
 - Finite Element Analysis (FEA)
@@ -167,7 +189,7 @@ Prototyping          → 3D Printing | Lab Fabrication
 ### **Embedded Systems & IoT**
 ```
 Microcontrollers     → ESP32 | Arduino
-Programming          → C++ | Python (basic)
+Programming          → Python | C/C++ | MySQL
 Hardware Integration → GPIO | I2C | SPI | Camera | Sensors
 ```
 
@@ -189,13 +211,14 @@ IoT Platforms        → WiFi Connectivity | MQTT (learning)
 ```
 Testing              → Functional Testing | Performance Validation | Metrology
 Quality              → Quality Inspection | Process Improvement | Documentation
-Manufacturing        → Production Supervision | Process Parameters | Tolerances
+Manufacturing        → CNC Production | Process Parameters | Tolerances
 ```
 
 ### **Development Tools**
 ```
 Version Control      → Git/GitHub
-IDEs                 → Arduino IDE | VS Code
+IDEs                 → VS Code | Cursor | Arduino IDE
+AI Assistants        → GitHub Copilot | Cursor | Replit AI | ChatGPT | Gemini
 Serialization        → JSON | ArduinoJson
 Documentation        → Technical Documentation | Professional READMEs
 ```
@@ -268,6 +291,7 @@ Combines mechanical design with embedded software:
 ## 🚀 What I'm Seeking
 
 **Ideal Next Opportunity:**
+- **Applied AI / GenAI tooling** roles
 - **Embedded Systems Development** roles
 - **Automotive Software/Electronics** companies
 - **Graduate/Trainee programs** in embedded systems
@@ -307,7 +331,7 @@ Combines mechanical design with embedded software:
 Interested in embedded systems, automotive technology, or need someone who understands both hardware and software? Let's talk!
 
 ### 📧 Contact
-- **Email:** [ginkalapavankumar@gmail.com](mailto:ginkalapavankumar@gmail.com)
+- **Email:** [pavankumarginkala@gmail.com](mailto:pavankumarginkala@gmail.com)
 - **Phone:** [+49 15510860854](tel:+4915510860854)
 - **LinkedIn:** [Pavan Kumar Ginkala](https://www.linkedin.com/in/pavan-kumar-ginkala)
 - **GitHub:** [@pavankumar-21](https://github.com/pavankumar-21)
@@ -316,8 +340,9 @@ Interested in embedded systems, automotive technology, or need someone who under
 
 ## 🏆 Key Achievements
 
-- ✅ **First Class with Distinction** in B.Eng (GPA: 1.5/5)
-- ✅ **1.5 years R&D & Production experience** in automotive sector
+- ✅ **First Class with Distinction** in B.Eng (grade 1.5, German scale)
+- ✅ **Fine-tuned Qwen2-VL-7B with QLoRA**: traffic counting error reduced by 65% (team result, group project grade 1.0)
+- ✅ **1+ year of R&D and production experience** in the automotive sector
 - ✅ **3 complete IoT projects** with cloud integration
 - ✅ **Professional standards** in code, documentation, security
 
@@ -337,10 +362,10 @@ Interested in embedded systems, automotive technology, or need someone who under
 
 ### 🌟 Open to Internships, Graduate Roles & Opportunities 🌟
 
-**[📧 Email](mailto:ginkalapavankumar@gmail.com) | [📱 Call](tel:+4915510860854) | [🔗 LinkedIn](https://www.linkedin.com/in/pavan-kumar-ginkala-a42a57193) | [⭐ GitHub Projects](https://github.com/pavankumar-21)**
+**[📧 Email](mailto:pavankumarginkala@gmail.com) | [📱 Call](tel:+4915510860854) | [🔗 LinkedIn](https://www.linkedin.com/in/pavan-kumar-ginkala) | [⭐ GitHub Projects](https://github.com/pavankumar-21)**
 
 </div>
 
 ---
 
-**Last Updated:** March 2025 | **Status:** MSc Student, Actively Seeking  Opportunities
+**Last Updated:** December 2026 | **Status:** M.Eng. Student, open to working-student roles and internships
